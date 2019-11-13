@@ -11,3 +11,9 @@ Generating PDF report is pretty straightforward on Windows 10.
 3. Click on the Print button, with "Microsoft Print to PDF" selected, "Save Print Output As" will appear.
 4. In the "Save Print Output As" browse to the location where you want to save the PDF file, type the File name and click on Save.
 5. After “printing” is done the PDF file will be saved in the directory of your choice with the name that you specified.
+
+<p align="center">
+    <a href="https://github.com/ykoziy/release-to-commerce-report/wiki/Updating-RTC-Report"><< Back</a>
+    &nbsp;&nbsp;&nbsp;
+    <a href="https://github.com/ykoziy/release-to-commerce-report/wiki">Home</a>
+</p>
