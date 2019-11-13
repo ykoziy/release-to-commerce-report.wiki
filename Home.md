@@ -12,3 +12,7 @@
 * [RTC Report Actions](https://github.com/ykoziy/release-to-commerce-report/wiki/RTC-Report-Actions)
 * [Updating RTC Report](https://github.com/ykoziy/release-to-commerce-report/wiki/Updating-RTC-Report)
 * [Generating RTC Report PDF](https://github.com/ykoziy/release-to-commerce-report/wiki/Generating-RTC-Report-PDF)
+
+<p align="center">
+    <a href="https://github.com/ykoziy/release-to-commerce-report/wiki/RTC-Report-Actions">Next >></a>
+</p>
