@@ -1,7 +1,7 @@
 # Updating RTC Report
 On this page the basic steps to update the report are described all the way from getting data from JDE up to executing an action selected from the drop down, in this example we will execute Detail action.
 
-1. Click on Data ribbon tab, in Connections group click on Refresh All. (This can be done from any worksheet)
+1. Click on Data ribbon tab, in Connections group click on Refresh All. (This can be done from any worksheet)  
 ![data ribbon excel](https://github.com/ykoziy/release-to-commerce-report/blob/master/docs/rtc_refresh_data.png)
 2. After data is finished updating you are now ready to use the actions in the drop down menu.
 3. Continuing with our example, select Detail from the actions drop down and click on Execute button.
