@@ -10,7 +10,7 @@ On this page the basic steps to update the report are described all the way from
 ![progress bar popup](https://github.com/ykoziy/release-to-commerce-report/blob/master/docs/rtc_progress_bar.png)
 5. Once the report is finished updating you will be notified. Now the detailed report worksheets are updated with the new data.
 
-<p align="center" markdown="1">
+<p align="center">
     <a href="https://github.com/ykoziy/release-to-commerce-report/wiki/RTC-Report-Actions"><< Back</a>
     &nbsp;&nbsp;&nbsp;
     <a href="https://github.com/ykoziy/release-to-commerce-report/wiki">Home</a>
