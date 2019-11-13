@@ -1,7 +1,7 @@
 # Release To Commerce Report Documentation Wiki
 
 ## Overview
-![RTC report main window](https://github.com/ykoziy/release-to-commerce-report/blob/master/docs/rtc_man_window.png)
+![RTC report main window](https://github.com/ykoziy/release-to-commerce-report/blob/master/docs/rtc_main_window.png)
 **_Figure 1:_** _The main RTC report page, worksheet with the name Report._
 
 1. Clear - this button clears the main report page.
