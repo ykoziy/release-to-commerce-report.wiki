@@ -12,7 +12,7 @@ To run any of those actions, required action is picked from the drop down menu a
 
 **NOTE: Refresh data first before using any of the actions in order to retrieve updated information from JDE.**
 
-<p align="center" markdown="1">
+<p align="center">
     <a href="https://github.com/ykoziy/release-to-commerce-report/wiki">Home</a>
     &nbsp;&nbsp;&nbsp;
     <a href="https://github.com/ykoziy/release-to-commerce-report/wiki/Updating-RTC-Report">Next >></a> 
