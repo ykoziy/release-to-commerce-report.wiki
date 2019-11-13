@@ -11,3 +11,9 @@ Actions in the order in which they appear
 To run any of those actions, required action is picked from the drop down menu and Execute button is pressed to execute an action that was selected.
 
 **NOTE: Refresh data first before using any of the actions in order to retrieve updated information from JDE.**
+
+<p align="center" markdown="1">
+    <a href="https://github.com/ykoziy/release-to-commerce-report/wiki">Home</a>
+    &nbsp;&nbsp;&nbsp;
+    <a href="https://github.com/ykoziy/release-to-commerce-report/wiki/Updating-RTC-Report">Next >></a> 
+</p>
